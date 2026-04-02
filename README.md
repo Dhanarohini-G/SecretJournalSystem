@@ -1,12 +1,11 @@
-\# Secret Journal System
+Secret Journal System
 
 
 
 A Java web application that allows users to securely create and manage personal journal entries.
 
 
-
-\## Features
+Features
 
 
 
@@ -18,7 +17,7 @@ A Java web application that allows users to securely create and manage personal 
 
 
 
-\## Technologies
+Technologies
 
 
 
